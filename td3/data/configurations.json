@@ -1,0 +1,95 @@
+[
+  {
+    "id": "gpt-oss-20b alone",
+    "kind": "single",
+    "panel": [
+      "openai/gpt-oss-20b"
+    ]
+  },
+  {
+    "id": "gpt-oss-120b alone",
+    "kind": "single",
+    "panel": [
+      "openai/gpt-oss-120b"
+    ]
+  },
+  {
+    "id": "day model alone",
+    "kind": "single",
+    "panel": [
+      "inclusionai/ling-3.0-flash-sante:free"
+    ]
+  },
+  {
+    "id": "TD2 2-of-3 quorum",
+    "kind": "quorum",
+    "threshold": 2,
+    "panel": [
+      "openai/gpt-oss-120b",
+      "cohere/north-mini-code:free",
+      "qwen/qwen3.8-27b"
+    ]
+  },
+  {
+    "id": "2-of-3 quorum of the day",
+    "kind": "quorum",
+    "threshold": 2,
+    "panel": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "inclusionai/ling-3.0-flash-sante:free"
+    ]
+  },
+  {
+    "id": "TD2 routing rule",
+    "kind": "routing",
+    "families": {
+      "F1 period": {
+        "cases": [
+          "C01",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C20"
+        ],
+        "first": "cohere/north-mini-code:free"
+      },
+      "F2 age on date": {
+        "cases": [
+          "C02",
+          "C08",
+          "C09",
+          "C11"
+        ],
+        "first": "openai/gpt-oss-120b"
+      },
+      "F2b age at order": {
+        "cases": [
+          "C10"
+        ],
+        "first": "openai/gpt-oss-20b"
+      },
+      "F3 product list": {
+        "cases": [
+          "C03",
+          "C12",
+          "C13",
+          "C14"
+        ],
+        "first": "dots-studio/dots-3-note-preview:free"
+      },
+      "F4 combinations": {
+        "cases": [
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19"
+        ],
+        "first": "openai/gpt-oss-20b"
+      }
+    },
+    "note": "first model per family as written in reports/td2.md (Pair C); the checks of the rule (deterministic reference SQL, human review) are not LLM calls: not executed here, no call counted; the rule was built from these same 20 TD 1 traces (in-sample); no fallback call needed because no first call was refused"
+  }
+]

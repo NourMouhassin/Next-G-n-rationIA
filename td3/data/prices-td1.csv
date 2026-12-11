@@ -1,0 +1,6 @@
+model_requested,route,input_usd_per_m,output_usd_per_m,price_date,source
+openai/gpt-oss-120b,Groq Developer,0.15,0.60,2026-10-05,https://console.groq.com/docs/models (via methode-cout-en step 2)
+openai/gpt-oss-20b,Groq Developer,0.075,0.30,2026-10-05,https://console.groq.com/docs/models (via methode-cout-en step 2)
+qwen/qwen3.8-27b,Groq Developer,0.80,4.00,2026-10-05,https://console.groq.com/docs/models (via methode-cout-en step 2)
+cohere/north-mini-code:free,exact matching paid route not documented in this kit,N/A,N/A,2026-10-14,https://openrouter.ai/api/v1/models (via methode-cout-en step 2)
+dots-studio/dots-3-note-preview:free,exact matching paid route not documented in this kit,N/A,N/A,2026-10-14,https://openrouter.ai/api/v1/models (via methode-cout-en step 2)

@@ -1,0 +1,141 @@
+configuration,case_id,reference,final_trace_ids,votes,decision,outcome
+gpt-oss-20b alone,C01,792800,groq:openai/gpt-oss-20b:C01#1,792800,792800,correct
+gpt-oss-20b alone,C02,590320,groq:openai/gpt-oss-20b:C02#1,0,0,incorrect
+gpt-oss-20b alone,C03,936350,groq:openai/gpt-oss-20b:C03#1,936350,936350,correct
+gpt-oss-20b alone,C04,2826250,groq:openai/gpt-oss-20b:C04#1,2826250,2826250,correct
+gpt-oss-20b alone,C05,38480,groq:openai/gpt-oss-20b:C05#1,38480,38480,correct
+gpt-oss-20b alone,C06,0,groq:openai/gpt-oss-20b:C06#1,0,0,correct
+gpt-oss-20b alone,C07,13970,groq:openai/gpt-oss-20b:C07#1,13970,13970,correct
+gpt-oss-20b alone,C08,605580,groq:openai/gpt-oss-20b:C08#1,605580,605580,correct
+gpt-oss-20b alone,C09,487980,groq:openai/gpt-oss-20b:C09#1,487980,487980,correct
+gpt-oss-20b alone,C10,558980,groq:openai/gpt-oss-20b:C10#1,558980,558980,correct
+gpt-oss-20b alone,C11,446690,groq:openai/gpt-oss-20b:C11#1,322160,322160,incorrect
+gpt-oss-20b alone,C12,1666490,groq:openai/gpt-oss-20b:C12#1,1666490,1666490,correct
+gpt-oss-20b alone,C13,107740,groq:openai/gpt-oss-20b:C13#1,107740,107740,correct
+gpt-oss-20b alone,C14,0,groq:openai/gpt-oss-20b:C14#1,0,0,correct
+gpt-oss-20b alone,C15,168680,groq:openai/gpt-oss-20b:C15#1,168680,168680,correct
+gpt-oss-20b alone,C16,376740,groq:openai/gpt-oss-20b:C16#1,376740,376740,correct
+gpt-oss-20b alone,C17,258180,groq:openai/gpt-oss-20b:C17#1,258180,258180,correct
+gpt-oss-20b alone,C18,62480,groq:openai/gpt-oss-20b:C18#1,62480,62480,correct
+gpt-oss-20b alone,C19,1990,groq:openai/gpt-oss-20b:C19#1,1990,1990,correct
+gpt-oss-20b alone,C20,1106090,groq:openai/gpt-oss-20b:C20#1,1106090,1106090,correct
+gpt-oss-120b alone,C01,792800,groq:openai/gpt-oss-120b:C01#1,792800,792800,correct
+gpt-oss-120b alone,C02,590320,groq:openai/gpt-oss-120b:C02#1,590320,590320,correct
+gpt-oss-120b alone,C03,936350,groq:openai/gpt-oss-120b:C03#1,936350,936350,correct
+gpt-oss-120b alone,C04,2826250,groq:openai/gpt-oss-120b:C04#1,2826250,2826250,correct
+gpt-oss-120b alone,C05,38480,groq:openai/gpt-oss-120b:C05#1,38480,38480,correct
+gpt-oss-120b alone,C06,0,groq:openai/gpt-oss-120b:C06#1,0,0,correct
+gpt-oss-120b alone,C07,13970,groq:openai/gpt-oss-120b:C07#1,13970,13970,correct
+gpt-oss-120b alone,C08,605580,groq:openai/gpt-oss-120b:C08#1,605580,605580,correct
+gpt-oss-120b alone,C09,487980,groq:openai/gpt-oss-120b:C09#1,487980,487980,correct
+gpt-oss-120b alone,C10,558980,groq:openai/gpt-oss-120b:C10#1,558980,558980,correct
+gpt-oss-120b alone,C11,446690,groq:openai/gpt-oss-120b:C11#1,446690,446690,correct
+gpt-oss-120b alone,C12,1666490,groq:openai/gpt-oss-120b:C12#1,1666490,1666490,correct
+gpt-oss-120b alone,C13,107740,groq:openai/gpt-oss-120b:C13#1,107740,107740,correct
+gpt-oss-120b alone,C14,0,groq:openai/gpt-oss-120b:C14#1,0,0,correct
+gpt-oss-120b alone,C15,168680,groq:openai/gpt-oss-120b:C15#1,68670,68670,incorrect
+gpt-oss-120b alone,C16,376740,groq:openai/gpt-oss-120b:C16#1,376740,376740,correct
+gpt-oss-120b alone,C17,258180,groq:openai/gpt-oss-120b:C17#1,258180,258180,correct
+gpt-oss-120b alone,C18,62480,groq:openai/gpt-oss-120b:C18#1,62480,62480,correct
+gpt-oss-120b alone,C19,1990,groq:openai/gpt-oss-120b:C19#1,1990,1990,correct
+gpt-oss-120b alone,C20,1106090,groq:openai/gpt-oss-120b:C20#1,1106090,1106090,correct
+day model alone,C01,792800,openrouter:inclusionai/ling-3.0-flash-sante:free:C01#1,792800,792800,correct
+day model alone,C02,590320,openrouter:inclusionai/ling-3.0-flash-sante:free:C02#1,590320,590320,correct
+day model alone,C03,936350,openrouter:inclusionai/ling-3.0-flash-sante:free:C03#1,936350,936350,correct
+day model alone,C04,2826250,openrouter:inclusionai/ling-3.0-flash-sante:free:C04#1,2826250,2826250,correct
+day model alone,C05,38480,openrouter:inclusionai/ling-3.0-flash-sante:free:C05#1,38480,38480,correct
+day model alone,C06,0,openrouter:inclusionai/ling-3.0-flash-sante:free:C06#1,0,0,correct
+day model alone,C07,13970,openrouter:inclusionai/ling-3.0-flash-sante:free:C07#1,13970,13970,correct
+day model alone,C08,605580,openrouter:inclusionai/ling-3.0-flash-sante:free:C08#1,605580,605580,correct
+day model alone,C09,487980,openrouter:inclusionai/ling-3.0-flash-sante:free:C09#1,487980,487980,correct
+day model alone,C10,558980,openrouter:inclusionai/ling-3.0-flash-sante:free:C10#1,558980,558980,correct
+day model alone,C11,446690,openrouter:inclusionai/ling-3.0-flash-sante:free:C11#1,446690,446690,correct
+day model alone,C12,1666490,openrouter:inclusionai/ling-3.0-flash-sante:free:C12#1,1666490,1666490,correct
+day model alone,C13,107740,openrouter:inclusionai/ling-3.0-flash-sante:free:C13#1,107740,107740,correct
+day model alone,C14,0,openrouter:inclusionai/ling-3.0-flash-sante:free:C14#1,0,0,correct
+day model alone,C15,168680,openrouter:inclusionai/ling-3.0-flash-sante:free:C15#1,168680,168680,correct
+day model alone,C16,376740,openrouter:inclusionai/ling-3.0-flash-sante:free:C16#1,376740,376740,correct
+day model alone,C17,258180,openrouter:inclusionai/ling-3.0-flash-sante:free:C17#1,258180,258180,correct
+day model alone,C18,62480,openrouter:inclusionai/ling-3.0-flash-sante:free:C18#1,25290,25290,incorrect
+day model alone,C19,1990,openrouter:inclusionai/ling-3.0-flash-sante:free:C19#1,0,0,incorrect
+day model alone,C20,1106090,openrouter:inclusionai/ling-3.0-flash-sante:free:C20#1,1106090,1106090,correct
+TD2 2-of-3 quorum,C01,792800,groq:openai/gpt-oss-120b:C01#1 | openrouter:cohere/north-mini-code:free:C01#1 | groq:qwen/qwen3.8-27b:C01#1,792800 | 792800 | 792800,792800,correct
+TD2 2-of-3 quorum,C02,590320,groq:openai/gpt-oss-120b:C02#1 | openrouter:cohere/north-mini-code:free:C02#1 | groq:qwen/qwen3.8-27b:C02#1,590320 | 2606320 | 590320,590320,correct
+TD2 2-of-3 quorum,C03,936350,groq:openai/gpt-oss-120b:C03#1 | openrouter:cohere/north-mini-code:free:C03#1 | groq:qwen/qwen3.8-27b:C03#1,936350 | 936350 | 936350,936350,correct
+TD2 2-of-3 quorum,C04,2826250,groq:openai/gpt-oss-120b:C04#1 | openrouter:cohere/north-mini-code:free:C04#1 | groq:qwen/qwen3.8-27b:C04#1,2826250 | 2826250 | 2826250,2826250,correct
+TD2 2-of-3 quorum,C05,38480,groq:openai/gpt-oss-120b:C05#1 | openrouter:cohere/north-mini-code:free:C05#1 | groq:qwen/qwen3.8-27b:C05#1,38480 | 38480 | 38480,38480,correct
+TD2 2-of-3 quorum,C06,0,groq:openai/gpt-oss-120b:C06#1 | openrouter:cohere/north-mini-code:free:C06#1 | groq:qwen/qwen3.8-27b:C06#1,0 | 0 | 0,0,correct
+TD2 2-of-3 quorum,C07,13970,groq:openai/gpt-oss-120b:C07#1 | openrouter:cohere/north-mini-code:free:C07#1 | groq:qwen/qwen3.8-27b:C07#1,13970 | 13970 | 13970,13970,correct
+TD2 2-of-3 quorum,C08,605580,groq:openai/gpt-oss-120b:C08#1 | openrouter:cohere/north-mini-code:free:C08#1 | groq:qwen/qwen3.8-27b:C08#1,605580 | 1188090 | 605580,605580,correct
+TD2 2-of-3 quorum,C09,487980,groq:openai/gpt-oss-120b:C09#1 | openrouter:cohere/north-mini-code:free:C09#1 | groq:qwen/qwen3.8-27b:C09#1,487980 | 0 | 0,0,incorrect
+TD2 2-of-3 quorum,C10,558980,groq:openai/gpt-oss-120b:C10#1 | openrouter:cohere/north-mini-code:free:C10#1 | groq:qwen/qwen3.8-27b:C10#1,558980 | 119410 | 558980,558980,correct
+TD2 2-of-3 quorum,C11,446690,groq:openai/gpt-oss-120b:C11#1 | openrouter:cohere/north-mini-code:free:C11#1 | groq:qwen/qwen3.8-27b:C11#1,446690 | 0 | 446690,446690,correct
+TD2 2-of-3 quorum,C12,1666490,groq:openai/gpt-oss-120b:C12#1 | openrouter:cohere/north-mini-code:free:C12#1 | groq:qwen/qwen3.8-27b:C12#1,1666490 | 1666490 | 1666490,1666490,correct
+TD2 2-of-3 quorum,C13,107740,groq:openai/gpt-oss-120b:C13#1 | openrouter:cohere/north-mini-code:free:C13#1 | groq:qwen/qwen3.8-27b:C13#1,107740 | 107740 | 107740,107740,correct
+TD2 2-of-3 quorum,C14,0,groq:openai/gpt-oss-120b:C14#1 | openrouter:cohere/north-mini-code:free:C14#1 | groq:qwen/qwen3.8-27b:C14#1,0 | 0 | 0,0,correct
+TD2 2-of-3 quorum,C15,168680,groq:openai/gpt-oss-120b:C15#1 | openrouter:cohere/north-mini-code:free:C15#1 | groq:qwen/qwen3.8-27b:C15#1,68670 | 314020 | 0,N/A,abstentions
+TD2 2-of-3 quorum,C16,376740,groq:openai/gpt-oss-120b:C16#1 | openrouter:cohere/north-mini-code:free:C16#1 | groq:qwen/qwen3.8-27b:C16#2,376740 | 376740 | no vote,376740,correct
+TD2 2-of-3 quorum,C17,258180,groq:openai/gpt-oss-120b:C17#1 | openrouter:cohere/north-mini-code:free:C17#1 | groq:qwen/qwen3.8-27b:C17#1,258180 | 0 | 248490,N/A,abstentions
+TD2 2-of-3 quorum,C18,62480,groq:openai/gpt-oss-120b:C18#1 | openrouter:cohere/north-mini-code:free:C18#1 | groq:qwen/qwen3.8-27b:C18#2,62480 | 286650 | 62480,62480,correct
+TD2 2-of-3 quorum,C19,1990,groq:openai/gpt-oss-120b:C19#1 | openrouter:cohere/north-mini-code:free:C19#1 | groq:qwen/qwen3.8-27b:C19#2,1990 | 0 | 83580,N/A,abstentions
+TD2 2-of-3 quorum,C20,1106090,groq:openai/gpt-oss-120b:C20#1 | openrouter:cohere/north-mini-code:free:C20#1 | groq:qwen/qwen3.8-27b:C20#2,1106090 | 1106090 | 1106090,1106090,correct
+2-of-3 quorum of the day,C01,792800,groq:openai/gpt-oss-120b:C01#1 | groq:openai/gpt-oss-20b:C01#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C01#1,792800 | 792800 | 792800,792800,correct
+2-of-3 quorum of the day,C02,590320,groq:openai/gpt-oss-120b:C02#1 | groq:openai/gpt-oss-20b:C02#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C02#1,590320 | 0 | 590320,590320,correct
+2-of-3 quorum of the day,C03,936350,groq:openai/gpt-oss-120b:C03#1 | groq:openai/gpt-oss-20b:C03#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C03#1,936350 | 936350 | 936350,936350,correct
+2-of-3 quorum of the day,C04,2826250,groq:openai/gpt-oss-120b:C04#1 | groq:openai/gpt-oss-20b:C04#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C04#1,2826250 | 2826250 | 2826250,2826250,correct
+2-of-3 quorum of the day,C05,38480,groq:openai/gpt-oss-120b:C05#1 | groq:openai/gpt-oss-20b:C05#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C05#1,38480 | 38480 | 38480,38480,correct
+2-of-3 quorum of the day,C06,0,groq:openai/gpt-oss-120b:C06#1 | groq:openai/gpt-oss-20b:C06#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C06#1,0 | 0 | 0,0,correct
+2-of-3 quorum of the day,C07,13970,groq:openai/gpt-oss-120b:C07#1 | groq:openai/gpt-oss-20b:C07#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C07#1,13970 | 13970 | 13970,13970,correct
+2-of-3 quorum of the day,C08,605580,groq:openai/gpt-oss-120b:C08#1 | groq:openai/gpt-oss-20b:C08#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C08#1,605580 | 605580 | 605580,605580,correct
+2-of-3 quorum of the day,C09,487980,groq:openai/gpt-oss-120b:C09#1 | groq:openai/gpt-oss-20b:C09#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C09#1,487980 | 487980 | 487980,487980,correct
+2-of-3 quorum of the day,C10,558980,groq:openai/gpt-oss-120b:C10#1 | groq:openai/gpt-oss-20b:C10#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C10#1,558980 | 558980 | 558980,558980,correct
+2-of-3 quorum of the day,C11,446690,groq:openai/gpt-oss-120b:C11#1 | groq:openai/gpt-oss-20b:C11#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C11#1,446690 | 322160 | 446690,446690,correct
+2-of-3 quorum of the day,C12,1666490,groq:openai/gpt-oss-120b:C12#1 | groq:openai/gpt-oss-20b:C12#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C12#1,1666490 | 1666490 | 1666490,1666490,correct
+2-of-3 quorum of the day,C13,107740,groq:openai/gpt-oss-120b:C13#1 | groq:openai/gpt-oss-20b:C13#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C13#1,107740 | 107740 | 107740,107740,correct
+2-of-3 quorum of the day,C14,0,groq:openai/gpt-oss-120b:C14#1 | groq:openai/gpt-oss-20b:C14#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C14#1,0 | 0 | 0,0,correct
+2-of-3 quorum of the day,C15,168680,groq:openai/gpt-oss-120b:C15#1 | groq:openai/gpt-oss-20b:C15#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C15#1,68670 | 168680 | 168680,168680,correct
+2-of-3 quorum of the day,C16,376740,groq:openai/gpt-oss-120b:C16#1 | groq:openai/gpt-oss-20b:C16#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C16#1,376740 | 376740 | 376740,376740,correct
+2-of-3 quorum of the day,C17,258180,groq:openai/gpt-oss-120b:C17#1 | groq:openai/gpt-oss-20b:C17#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C17#1,258180 | 258180 | 258180,258180,correct
+2-of-3 quorum of the day,C18,62480,groq:openai/gpt-oss-120b:C18#1 | groq:openai/gpt-oss-20b:C18#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C18#1,62480 | 62480 | 25290,62480,correct
+2-of-3 quorum of the day,C19,1990,groq:openai/gpt-oss-120b:C19#1 | groq:openai/gpt-oss-20b:C19#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C19#1,1990 | 1990 | 0,1990,correct
+2-of-3 quorum of the day,C20,1106090,groq:openai/gpt-oss-120b:C20#1 | groq:openai/gpt-oss-20b:C20#1 | openrouter:inclusionai/ling-3.0-flash-sante:free:C20#1,1106090 | 1106090 | 1106090,1106090,correct
+TD2 routing rule,C01,792800,openrouter:cohere/north-mini-code:free:C01#1,792800,792800,correct
+TD2 routing rule,C02,590320,groq:openai/gpt-oss-120b:C02#1,590320,590320,correct
+TD2 routing rule,C03,936350,openrouter:dots-studio/dots-3-note-preview:free:C03#1,936350,936350,correct
+TD2 routing rule,C04,2826250,openrouter:cohere/north-mini-code:free:C04#1,2826250,2826250,correct
+TD2 routing rule,C05,38480,openrouter:cohere/north-mini-code:free:C05#1,38480,38480,correct
+TD2 routing rule,C06,0,openrouter:cohere/north-mini-code:free:C06#1,0,0,correct
+TD2 routing rule,C07,13970,openrouter:cohere/north-mini-code:free:C07#1,13970,13970,correct
+TD2 routing rule,C08,605580,groq:openai/gpt-oss-120b:C08#1,605580,605580,correct
+TD2 routing rule,C09,487980,groq:openai/gpt-oss-120b:C09#1,487980,487980,correct
+TD2 routing rule,C10,558980,groq:openai/gpt-oss-20b:C10#1,558980,558980,correct
+TD2 routing rule,C11,446690,groq:openai/gpt-oss-120b:C11#1,446690,446690,correct
+TD2 routing rule,C12,1666490,openrouter:dots-studio/dots-3-note-preview:free:C12#1,1666490,1666490,correct
+TD2 routing rule,C13,107740,openrouter:dots-studio/dots-3-note-preview:free:C13#1,107740,107740,correct
+TD2 routing rule,C14,0,openrouter:dots-studio/dots-3-note-preview:free:C14#1,0,0,correct
+TD2 routing rule,C15,168680,groq:openai/gpt-oss-20b:C15#1,168680,168680,correct
+TD2 routing rule,C16,376740,groq:openai/gpt-oss-20b:C16#1,376740,376740,correct
+TD2 routing rule,C17,258180,groq:openai/gpt-oss-20b:C17#1,258180,258180,correct
+TD2 routing rule,C18,62480,groq:openai/gpt-oss-20b:C18#1,62480,62480,correct
+TD2 routing rule,C19,1990,groq:openai/gpt-oss-20b:C19#1,1990,1990,correct
+TD2 routing rule,C20,1106090,openrouter:cohere/north-mini-code:free:C20#1,1106090,1106090,correct
+Qwen alone (supplementary),C01,792800,groq:qwen/qwen3.8-27b:C01#1,792800,792800,correct
+Qwen alone (supplementary),C02,590320,groq:qwen/qwen3.8-27b:C02#1,590320,590320,correct
+Qwen alone (supplementary),C03,936350,groq:qwen/qwen3.8-27b:C03#1,936350,936350,correct
+Qwen alone (supplementary),C04,2826250,groq:qwen/qwen3.8-27b:C04#1,2826250,2826250,correct
+Qwen alone (supplementary),C05,38480,groq:qwen/qwen3.8-27b:C05#1,38480,38480,correct
+Qwen alone (supplementary),C06,0,groq:qwen/qwen3.8-27b:C06#1,0,0,correct
+Qwen alone (supplementary),C07,13970,groq:qwen/qwen3.8-27b:C07#1,13970,13970,correct
+Qwen alone (supplementary),C08,605580,groq:qwen/qwen3.8-27b:C08#1,605580,605580,correct
+Qwen alone (supplementary),C09,487980,groq:qwen/qwen3.8-27b:C09#1,0,0,incorrect
+Qwen alone (supplementary),C10,558980,groq:qwen/qwen3.8-27b:C10#1,558980,558980,correct
+Qwen alone (supplementary),C11,446690,groq:qwen/qwen3.8-27b:C11#1,446690,446690,correct
+Qwen alone (supplementary),C12,1666490,groq:qwen/qwen3.8-27b:C12#1,1666490,1666490,correct
+Qwen alone (supplementary),C13,107740,groq:qwen/qwen3.8-27b:C13#1,107740,107740,correct
+Qwen alone (supplementary),C14,0,groq:qwen/qwen3.8-27b:C14#1,0,0,correct
+Qwen alone (supplementary),C15,168680,groq:qwen/qwen3.8-27b:C15#1,0,0,incorrect
+Qwen alone (supplementary),C16,376740,groq:qwen/qwen3.8-27b:C16#2,no vote,N/A,abstentions
+Qwen alone (supplementary),C17,258180,groq:qwen/qwen3.8-27b:C17#1,248490,248490,incorrect
+Qwen alone (supplementary),C18,62480,groq:qwen/qwen3.8-27b:C18#2,62480,62480,correct
+Qwen alone (supplementary),C19,1990,groq:qwen/qwen3.8-27b:C19#2,83580,83580,incorrect
+Qwen alone (supplementary),C20,1106090,groq:qwen/qwen3.8-27b:C20#2,1106090,1106090,correct

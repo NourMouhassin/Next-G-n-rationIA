@@ -1,0 +1,33 @@
+figure_id,description,value,unit,formula
+IN_API_20B,"API-equivalent cost per question, gpt-oss-20b alone",0.000199405,USD,configuration-table.csv
+IN_WRONG_20B,"Wrong answers, gpt-oss-20b alone",2 of 20,count,configuration-table.csv
+IN_ABST_20B,"Abstentions, gpt-oss-20b alone",0 of 20,count,configuration-table.csv
+IN_API_120B,"API-equivalent cost per question, gpt-oss-120b alone",0.000373879,USD,configuration-table.csv
+IN_WRONG_120B,"Wrong answers, gpt-oss-120b alone",1 of 20,count,configuration-table.csv
+IN_ABST_120B,"Abstentions, gpt-oss-120b alone",0 of 20,count,configuration-table.csv
+IN_E,"Cost of an error E (assumption, Pair B)",100.00,USD,decision.md section 2
+IN_A,"Cost of an abstention A (assumption, Pair B)",5.00,USD,decision.md section 2
+TOT_20B,"Total cost per question, 20B, at E and A",10.000199405,USD,api + wrong/20*E + abst/20*A
+TOT_120B,"Total cost per question, 120B, at E and A",5.000373879,USD,api + wrong/20*E + abst/20*A
+TIP_E_STAR,Tipping point: cost of an error E* where 20B and 120B cost the same per question,0.00348948,USD per error,(api_120B - api_20B) / ((wrong_20B - wrong_120B)/20)
+TIP_RATIO,Use-case E divided by E*,28657.6,times,E / E*
+TIP_SIDE,Cheaper configuration at the use-case E,120B cheaper,text,compare E with E*
+TIP_CHECK,Difference of the two totals at E* (must be 0),0.000000000000,USD,total_20B(E*) - total_120B(E*)
+TIP_Q_STAR,Wrong-answer frequency of 120B where it costs the same as 20B (E and A fixed),0.0999982553,proportion,(total_20B - api_120B - abst_120B/20*A) / E
+TIP_Q_STAR_OF20,"Same, written as wrong answers out of 20",1.99997 of 20,count,q* x 20
+TIP_K_STAR,"Multiplier of the 120B call price where 120B costs the same as 20B (E, A, counts fixed)",13373.8,times,(total_20B - wrong_120B/20*E) / api_120B
+WIL_0_OF_20,Wilson 95 % interval for 0 wrong out of 20,0.0% to 16.1%,percent,"z=1.96, n=20; exact 0.000000 to 0.161130"
+WIL_1_OF_20,Wilson 95 % interval for 1 wrong out of 20,0.9% to 23.6%,percent,"z=1.96, n=20; exact 0.008881 to 0.236136"
+WIL_2_OF_20,Wilson 95 % interval for 2 wrong out of 20,2.8% to 30.1%,percent,"z=1.96, n=20; exact 0.027866 to 0.301038"
+WIL_3_OF_20,Wilson 95 % interval for 3 wrong out of 20,5.2% to 36.0%,percent,"z=1.96, n=20; exact 0.052368 to 0.360423"
+STR_120B_ERR_OBS,"120B error component per question, observed",5.0000,USD,wrong/20 * E
+STR_120B_ERR_UP,120B error component per question at the upper bound,23.6136,USD,upper * E
+STR_120B_TOT_UP,120B total per question at the upper bound,23.6140,USD,api + upper * E
+STR_20B_ERR_UP,20B error component per question at its upper bound,30.1038,USD,upper * E
+STR_20B_TOT_UP,20B total per question at its upper bound,30.1040,USD,api + upper * E
+STR_120B_ERR_LOW,120B error component per question at the lower bound,0.8881,USD,lower * E
+STR_20B_ERR_LOW,20B error component per question at its lower bound,2.7866,USD,lower * E
+STR_ADVERSE,120B at upper bound vs 20B observed: which is cheaper,20B cheaper,text,total_120B(upper) vs total_20B(observed)
+STR_BOTH_UP,Both at their upper bounds: which is cheaper,120B cheaper,text,total_120B(upper) vs total_20B(upper)
+STR_OVERLAP,Overlap of the two 95 % intervals,2.8% to 23.6%,percent,intersection of the two Wilson intervals
+STR_ERR_VS_API,120B error component at the upper bound divided by 120B API cost per question,63158,times,(upper * E) / api_120B

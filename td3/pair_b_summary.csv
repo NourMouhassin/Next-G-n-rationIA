@@ -1,0 +1,8 @@
+configuration,correct,incorrect,abstentions,attempts,access_failures,known_usage_attempts,costed_attempts,input_tokens,output_tokens,known_subtotal_usd_ex_tax,api_equivalent_usd_ex_tax,api_equivalent_per_question_usd_ex_tax,error_cost_per_question,abstention_cost_per_question,business_subtotal_per_question,total_per_question
+gpt-oss-20b alone,18,2,0,20,0,20,20,12814,5027,0.00398810,0.00398810,0.000199405,10,0,10,10.000199405
+gpt-oss-120b alone,19,1,0,20,0,20,20,12814,4576,0.00747758,0.00747758,0.000373879,5,0,5,5.000373879
+day model alone,18,2,0,20,0,20,0,12958,2527,N/A,N/A,N/A,10,0,10,N/A
+TD2 2-of-3 quorum,16,1,3,64,5,59,39,35986,9876,0.02740398,N/A,N/A,5,0.75,5.75,N/A
+2-of-3 quorum of the day,20,0,0,60,0,60,40,38586,12130,0.01146568,N/A,N/A,0,0,0,N/A
+TD2 routing rule,20,0,0,20,0,20,10,12134,4312,0.00325198,N/A,N/A,0,0,0,N/A
+Qwen alone (supplementary),15,4,1,24,5,19,19,11978,2586,0.0199264,0.0199264,0.00099632,20,0.25,20.25,20.25099632

@@ -1,0 +1,8 @@
+gpt-oss-20b alone: C02 incorrect: [0] -> 0; ref=590320; C11 incorrect: [322160] -> 322160; ref=446690
+gpt-oss-120b alone: C15 incorrect: [68670] -> 68670; ref=168680
+day model alone: C18 incorrect: [25290] -> 25290; ref=62480; C19 incorrect: [0] -> 0; ref=1990
+TD2 2-of-3 quorum: C09 incorrect: [487980, 0, 0] -> 0; ref=487980; C15 abstentions: [68670, 314020, 0] -> None; ref=168680; C17 abstentions: [258180, 0, 248490] -> None; ref=258180; C19 abstentions: [1990, 0, 83580] -> None; ref=1990
+2-of-3 quorum of the day: all 20 correct
+TD2 routing rule: all 20 correct
+Qwen alone (supplementary): C09 incorrect: [0] -> 0; ref=487980; C15 incorrect: [0] -> 0; ref=168680; C16 abstentions: [None] -> None; ref=376740; C17 incorrect: [248490] -> 248490; ref=258180; C19 incorrect: [83580] -> 83580; ref=1990
+All six configurations match Pair A on 12 checked numeric/coverage fields; per-call prices match where listed.
