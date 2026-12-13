@@ -15,6 +15,14 @@ Status: the six lines are computed on the data of the day (traces of TD 1, `trac
 | `data/plan-evidence.template.csv` | Empty template for a free-plan proof (model, plan, checked date, source). Not used until filled and passed with `--plan-evidence`. |
 | `configuration-table.csv` | Result: the columns of `configuration-comparison-en.csv`, then the columns named in the assignment. |
 | `per-call-costs.csv` | One line per call made: state, tokens, price used, cost or `N/A`. Every total can be rebuilt from it. |
+| `decision.md`, `pair_b_outcomes.py`, `pair_b_summary.csv`, `pair_b_audit.csv`, `pair_b_audit.log`, `pair_b_call_evidence.csv`, `pair_b_question_evidence.csv` | Pair B: decision, economic assumptions, independent recomputation of the six lines (`python3 td3/pair_b_outcomes.py`, from the repository root). |
+| `slides.pdf`, `slides-outline.md`, `slides.md` | The three slides: `slides.pdf` is the deck itself (3 pages, one per slide); `slides.md` is its text copy; `slides-outline.md` is Pair B's outline. |
+| `analysis.md`, `pair_c_analysis.py`, `pair_c_figures.csv` | Pair C: tipping point, Wilson interval, stress test, limits (`python3 td3/pair_c_analysis.py`, from the repository root). |
+| `review-A.md`, `review-B.md`, `review-C.md` | Cross reviews of step 4: what each reviewer recomputed, found and fixed. |
+| `modified-case.md`, `modified-case-table.csv`, `modified-case-per-call-costs.csv`, `build_modified_case_table.py` | Step 5: the day's modified case (`openai/gpt-oss-120b` withdrawn). The refused calls are synthetic, derived from the traces. The command is in `modified-case.md`. |
+| `slide3-sources.md` | Step 6: one line per figure of slide 3, with its evidence and its inputs. |
+| `.gitattributes` | `*.csv -text`: Git keeps the line endings of the CSV files exactly as the scripts write them, so a fresh clone rebuilds them byte for byte. |
+| `../reports/td3.md` | Report of the TD (repository root, folder `reports/`). |
 
 Rebuild the table from the repository root (fresh clone, standard library only):
 
@@ -99,4 +107,5 @@ Reading note for the quorum of the day: gpt-oss-120b is wrong on C15, gpt-oss-20
 
 - [ ] Confirm yourself the first model of each family against `td2/binome-C/routing-rule-en.md` and `policy.json` (decision 7; Pair B reports a match).
 - [ ] Add a free-plan proof for the Groq calls, if the sub-group has one (source and date), in `data/plan-evidence.csv`, then rerun with `--plan-evidence data/plan-evidence.csv`. Without it, real spend stays `N/A` on every line that contains a Groq call.
-- [ ] Commit this first table at 15:30, unchanged; the modified case (gpt-oss-120b withdrawn) goes in a second file.
+- [ ] The first table (`configuration-table.csv`) and the first decision (`decision.md`) go in the 15:30 commit unchanged. The modified case has its own files and does not change them.
+- [ ] Fill the brackets of the three review files and of `../reports/td3.md` (names, hashes, results of the checks) before the last commit.
